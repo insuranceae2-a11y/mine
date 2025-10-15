@@ -1,6 +1,4 @@
 import React, { useState, useEffect, useCallback } from 'react';
-import { Language, View, QuoteFormData, QuoteResult } from './types';
-import { computeBallpark, generateWhatsAppLink } from './services/quoteService';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import QuoteForm from './components/QuoteForm';
@@ -12,6 +10,11 @@ import HowItWorks from './components/HowItWorks';
 import Testimonials from './components/Testimonials';
 import FloatingWhatsApp from './components/FloatingWhatsApp';
 import ForSale from './components/ForSale';
+
+import { Language, View, QuoteFormData, QuoteResult } from './types';
+
+
+import { computeBallpark, generateWhatsAppLink } from './services/quoteService.ts';
 
 declare global {
     interface Window {
